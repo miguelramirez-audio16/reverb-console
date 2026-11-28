@@ -1,0 +1,6 @@
+{
+  "name": "Reverb Console",
+  "description": "Procesador de reverberación en tiempo real para micrófono usando Web Audio API, diseñado con estética de consola oscura y controles táctiles de baja latencia.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
