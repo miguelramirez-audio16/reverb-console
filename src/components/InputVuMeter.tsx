@@ -13,15 +13,15 @@ const MAX_DB = 0;
 
 const SCALE_MARKS = [-48, -36, -24, -18, -12, -6, -3, 0];
 
-function getSegmentClass(index: number, isPeakCapable: string) {
+function getSegmentClass(index: number, number: string) {
   const ratio = (index + 1) / SEGMENT_COUNT;
   if (ratio > 0.85) {
-    return `active ${isPeakCapable === 'true' ? 'bg-red-500 data-peak:bg-red-300' : 'bg-red-500/80 data-peak:bg-red-400'}`;
+    return `active ${number === 'true' ? 'bg-red-500 data-peak:bg-red-300' : 'bg-red-500/80 data-peak:bg-red-400'}`;
   }
   if (ratio > 0.65) {
-    return `active ${isPeakCapable === 'true' ? 'bg-amber-400 data-peak:bg-amber-200' : 'bg-amber-400/80 data-peak:bg-amber-300'}`;
+    return `active ${number === 'true' ? 'bg-amber-400 data-peak:bg-amber-200' : 'bg-amber-400/80 data-peak:bg-amber-300'}`;
   }
-  return `active ${isPeakCapable === 'true' ? 'bg-emerald-400 data-peak:bg-emerald-200' : 'bg-emerald-400/80 data-peak:bg-emerald-300'}`;
+  return `active ${number === 'true' ? 'bg-emerald-400 data-peak:bg-emerald-200' : 'bg-emerald-400/80 data-peak:bg-emerald-300'}`;
 }
 
 export function InputVuMeter({ isAudioOn, getMeterReading }: InputVuMeterProps) {
